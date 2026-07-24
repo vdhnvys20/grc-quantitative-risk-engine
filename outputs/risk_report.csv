@@ -1,1 +1,6 @@
-
+scenario_id,threat_description,likelihood_inherent,impact_inherent,mitigating_control,likelihood_residual,impact_residual,nist_csf_2_mapping,inherent_risk_score,residual_risk_score,inherent_risk_level,residual_risk_level
+RSK-01,Unencrypted AWS S3 bucket containing PII exposed to the public internet.,4,5,Enable AES-256 KMS encryption and enforce Block Public Access.,1,5,PR.DS-01,20,5,Critical,Medium
+RSK-02,Missing MFA on the VPN portal leading to a credential stuffing attack.,5,4,Enforce FIDO2 hardware tokens or push-based MFA for all remote access.,2,4,PR.AA-01,20,8,Critical,Medium
+RSK-03,Unpatched Windows domain controller exploited via a known critical vulnerability.,3,5,Implement automated patch management with a 7-day SLA for critical CVEs.,1,5,ID.RA-01,15,5,Critical,Medium
+RSK-04,Employee falls for a targeted phishing email and downloads a malicious payload.,5,3,Deploy Endpoint Detection and Response (EDR) and conduct quarterly phishing simulations.,3,2,PR.AT-01,15,6,Critical,Medium
+RSK-05,"Third-party software vendor is breached, exposing shared corporate data.",3,4,Require annual SOC 2 Type II reports and conduct pre-onboarding security reviews.,2,3,ID.RA-10,12,6,High,Medium
