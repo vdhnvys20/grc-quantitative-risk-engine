@@ -1,0 +1,52 @@
+[
+  {
+    "scenario_id": "RSK-01",
+    "threat_description": "Unencrypted AWS S3 bucket containing PII exposed to the public internet.",
+    "likelihood_inherent": 4,
+    "impact_inherent": 5,
+    "mitigating_control": "Enable AES-256 KMS encryption and enforce Block Public Access.",
+    "likelihood_residual": 1,
+    "impact_residual": 5,
+    "nist_csf_2_mapping": "PR.DS-01"
+  },
+  {
+    "scenario_id": "RSK-02",
+    "threat_description": "Missing MFA on the VPN portal leading to a credential stuffing attack.",
+    "likelihood_inherent": 5,
+    "impact_inherent": 4,
+    "mitigating_control": "Enforce FIDO2 hardware tokens or push-based MFA for all remote access.",
+    "likelihood_residual": 2,
+    "impact_residual": 4,
+    "nist_csf_2_mapping": "PR.AA-01"
+  },
+  {
+    "scenario_id": "RSK-03",
+    "threat_description": "Unpatched Windows domain controller exploited via a known critical vulnerability.",
+    "likelihood_inherent": 3,
+    "impact_inherent": 5,
+    "mitigating_control": "Implement automated patch management with a 7-day SLA for critical CVEs.",
+    "likelihood_residual": 1,
+    "impact_residual": 5,
+    "nist_csf_2_mapping": "ID.RA-01"
+  },
+  {
+    "scenario_id": "RSK-04",
+    "threat_description": "Employee falls for a targeted phishing email and downloads a malicious payload.",
+    "likelihood_inherent": 5,
+    "impact_inherent": 3,
+    "mitigating_control": "Deploy Endpoint Detection and Response (EDR) and conduct quarterly phishing simulations.",
+    "likelihood_residual": 3,
+    "impact_residual": 2,
+    "nist_csf_2_mapping": "PR.AT-01"
+  },
+  {
+    "scenario_id": "RSK-05",
+    "threat_description": "Third-party software vendor is breached, exposing shared corporate data.",
+    "likelihood_inherent": 3,
+    "impact_inherent": 4,
+    "mitigating_control": "Require annual SOC 2 Type II reports and conduct pre-onboarding security reviews.",
+    "likelihood_residual": 2,
+    "impact_residual": 3,
+    "nist_csf_2_mapping": "ID.RA-10"
+  }
+]
